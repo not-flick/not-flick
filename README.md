@@ -1,4 +1,7 @@
-## Hi there 👋
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/d6e21066-4822-4cb8-9605-8368d60afce6" />
+
+•c++ •c#
+wanna learn x86_64 asm
 
 <!--
 **not-flick/not-flick** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
