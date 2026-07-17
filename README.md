@@ -1,6 +1,6 @@
 <img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/d6e21066-4822-4cb8-9605-8368d60afce6" />
 
-•c++ •c# •python •rust //
+•c++ •c# •python •rust •c //
  x86_64 asm
 
 <!--
